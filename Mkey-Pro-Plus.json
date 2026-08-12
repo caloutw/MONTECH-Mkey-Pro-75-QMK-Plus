@@ -3815,7 +3815,7 @@
           "label": "Custom 1",
           "content": [
             {
-              "label": "Function",
+              "label": "Rotate",
               "type": "dropdown",
               "content": [
                 "id_knob_f1",
@@ -3838,6 +3838,57 @@
                 [
                   "Horizontal Scroll",
                   3
+                ]
+              ]
+            },
+            {
+              "label": "Fn + Press",
+              "type": "dropdown",
+              "content": [
+                "id_knob_fn1",
+                17,
+                9
+              ],
+              "options": [
+                [
+                  "None",
+                  0
+                ],
+                [
+                  "Run Macro 1",
+                  1
+                ],
+                [
+                  "Run Macro 2",
+                  2
+                ],
+                [
+                  "Run Macro 3",
+                  3
+                ],
+                [
+                  "Play / Pause",
+                  4
+                ],
+                [
+                  "Mute",
+                  5
+                ],
+                [
+                  "Sleep",
+                  6
+                ],
+                [
+                  "Power Off",
+                  7
+                ],
+                [
+                  "Lock Screen",
+                  8
+                ],
+                [
+                  "Next Knob Profile",
+                  9
                 ]
               ]
             },
@@ -3923,7 +3974,7 @@
           "label": "Custom 2",
           "content": [
             {
-              "label": "Function",
+              "label": "Rotate",
               "type": "dropdown",
               "content": [
                 "id_knob_f2",
@@ -3946,6 +3997,57 @@
                 [
                   "Horizontal Scroll",
                   3
+                ]
+              ]
+            },
+            {
+              "label": "Fn + Press",
+              "type": "dropdown",
+              "content": [
+                "id_knob_fn2",
+                17,
+                10
+              ],
+              "options": [
+                [
+                  "None",
+                  0
+                ],
+                [
+                  "Run Macro 1",
+                  1
+                ],
+                [
+                  "Run Macro 2",
+                  2
+                ],
+                [
+                  "Run Macro 3",
+                  3
+                ],
+                [
+                  "Play / Pause",
+                  4
+                ],
+                [
+                  "Mute",
+                  5
+                ],
+                [
+                  "Sleep",
+                  6
+                ],
+                [
+                  "Power Off",
+                  7
+                ],
+                [
+                  "Lock Screen",
+                  8
+                ],
+                [
+                  "Next Knob Profile",
+                  9
                 ]
               ]
             },
@@ -4031,7 +4133,7 @@
           "label": "Custom 3",
           "content": [
             {
-              "label": "Function",
+              "label": "Rotate",
               "type": "dropdown",
               "content": [
                 "id_knob_f3",
@@ -4054,6 +4156,57 @@
                 [
                   "Horizontal Scroll",
                   3
+                ]
+              ]
+            },
+            {
+              "label": "Fn + Press",
+              "type": "dropdown",
+              "content": [
+                "id_knob_fn3",
+                17,
+                11
+              ],
+              "options": [
+                [
+                  "None",
+                  0
+                ],
+                [
+                  "Run Macro 1",
+                  1
+                ],
+                [
+                  "Run Macro 2",
+                  2
+                ],
+                [
+                  "Run Macro 3",
+                  3
+                ],
+                [
+                  "Play / Pause",
+                  4
+                ],
+                [
+                  "Mute",
+                  5
+                ],
+                [
+                  "Sleep",
+                  6
+                ],
+                [
+                  "Power Off",
+                  7
+                ],
+                [
+                  "Lock Screen",
+                  8
+                ],
+                [
+                  "Next Knob Profile",
+                  9
                 ]
               ]
             },

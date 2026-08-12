@@ -1,0 +1,4444 @@
+{
+  "name": "Mkey PRO Plus",
+  "vendorId": "0x362D",
+  "productId": "0x1700",
+  "keycodes": [
+    "qmk_lighting"
+  ],
+  "menus": [
+    {
+      "label": "Lighting",
+      "content": [
+        {
+          "label": "Backlight",
+          "content": [
+            {
+              "label": "Brightness",
+              "type": "range",
+              "options": [
+                0,
+                255
+              ],
+              "content": [
+                "id_qmk_rgb_matrix_brightness",
+                3,
+                1
+              ]
+            },
+            {
+              "label": "Effect",
+              "type": "dropdown",
+              "content": [
+                "id_qmk_rgb_matrix_effect",
+                3,
+                2
+              ],
+              "options": [
+                [
+                  "Off",
+                  0
+                ],
+                [
+                  "Solid",
+                  1
+                ],
+                [
+                  "Breathing",
+                  2
+                ],
+                [
+                  "Rainbow",
+                  4
+                ],
+                [
+                  "Single Point",
+                  18
+                ],
+                [
+                  "Custom 1",
+                  100
+                ],
+                [
+                  "Custom 2",
+                  101
+                ]
+              ]
+            },
+            {
+              "label": "Effect Speed",
+              "type": "range",
+              "options": [
+                0,
+                255
+              ],
+              "showIf": "{id_qmk_rgb_matrix_effect} > 1 && {id_qmk_rgb_matrix_effect} < 100",
+              "content": [
+                "id_qmk_rgb_matrix_effect_speed",
+                3,
+                3
+              ]
+            },
+            {
+              "label": "Color",
+              "type": "color",
+              "showIf": "({id_qmk_rgb_matrix_effect} == 1 || {id_qmk_rgb_matrix_effect} == 2 || {id_qmk_rgb_matrix_effect} == 18)",
+              "content": [
+                "id_qmk_rgb_matrix_color",
+                3,
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Custom 1",
+      "content": [
+        {
+          "label": "All Keys",
+          "content": [
+            {
+              "label": "Set All Colors",
+              "type": "color",
+              "content": [
+                "id_p1_fillc",
+                32,
+                240
+              ]
+            },
+            {
+              "label": "Set All Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_fillb",
+                33,
+                240
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Function Row",
+          "content": [
+            {
+              "label": "Esc",
+              "type": "color",
+              "content": [
+                "id_p1_c0",
+                32,
+                0
+              ]
+            },
+            {
+              "label": "Esc Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b0",
+                33,
+                0
+              ]
+            },
+            {
+              "label": "F1",
+              "type": "color",
+              "content": [
+                "id_p1_c1",
+                32,
+                1
+              ]
+            },
+            {
+              "label": "F1 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b1",
+                33,
+                1
+              ]
+            },
+            {
+              "label": "F2",
+              "type": "color",
+              "content": [
+                "id_p1_c2",
+                32,
+                2
+              ]
+            },
+            {
+              "label": "F2 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b2",
+                33,
+                2
+              ]
+            },
+            {
+              "label": "F3",
+              "type": "color",
+              "content": [
+                "id_p1_c3",
+                32,
+                3
+              ]
+            },
+            {
+              "label": "F3 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b3",
+                33,
+                3
+              ]
+            },
+            {
+              "label": "F4",
+              "type": "color",
+              "content": [
+                "id_p1_c4",
+                32,
+                4
+              ]
+            },
+            {
+              "label": "F4 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b4",
+                33,
+                4
+              ]
+            },
+            {
+              "label": "F5",
+              "type": "color",
+              "content": [
+                "id_p1_c5",
+                32,
+                5
+              ]
+            },
+            {
+              "label": "F5 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b5",
+                33,
+                5
+              ]
+            },
+            {
+              "label": "F6",
+              "type": "color",
+              "content": [
+                "id_p1_c6",
+                32,
+                6
+              ]
+            },
+            {
+              "label": "F6 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b6",
+                33,
+                6
+              ]
+            },
+            {
+              "label": "F7",
+              "type": "color",
+              "content": [
+                "id_p1_c7",
+                32,
+                7
+              ]
+            },
+            {
+              "label": "F7 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b7",
+                33,
+                7
+              ]
+            },
+            {
+              "label": "F8",
+              "type": "color",
+              "content": [
+                "id_p1_c8",
+                32,
+                8
+              ]
+            },
+            {
+              "label": "F8 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b8",
+                33,
+                8
+              ]
+            },
+            {
+              "label": "F9",
+              "type": "color",
+              "content": [
+                "id_p1_c9",
+                32,
+                9
+              ]
+            },
+            {
+              "label": "F9 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b9",
+                33,
+                9
+              ]
+            },
+            {
+              "label": "F10",
+              "type": "color",
+              "content": [
+                "id_p1_c10",
+                32,
+                10
+              ]
+            },
+            {
+              "label": "F10 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b10",
+                33,
+                10
+              ]
+            },
+            {
+              "label": "F11",
+              "type": "color",
+              "content": [
+                "id_p1_c11",
+                32,
+                11
+              ]
+            },
+            {
+              "label": "F11 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b11",
+                33,
+                11
+              ]
+            },
+            {
+              "label": "F12",
+              "type": "color",
+              "content": [
+                "id_p1_c12",
+                32,
+                12
+              ]
+            },
+            {
+              "label": "F12 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b12",
+                33,
+                12
+              ]
+            },
+            {
+              "label": "Delete",
+              "type": "color",
+              "content": [
+                "id_p1_c13",
+                32,
+                13
+              ]
+            },
+            {
+              "label": "Delete Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b13",
+                33,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Number Row",
+          "content": [
+            {
+              "label": "Grave",
+              "type": "color",
+              "content": [
+                "id_p1_c14",
+                32,
+                14
+              ]
+            },
+            {
+              "label": "Grave Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b14",
+                33,
+                14
+              ]
+            },
+            {
+              "label": "1",
+              "type": "color",
+              "content": [
+                "id_p1_c15",
+                32,
+                15
+              ]
+            },
+            {
+              "label": "1 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b15",
+                33,
+                15
+              ]
+            },
+            {
+              "label": "2",
+              "type": "color",
+              "content": [
+                "id_p1_c16",
+                32,
+                16
+              ]
+            },
+            {
+              "label": "2 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b16",
+                33,
+                16
+              ]
+            },
+            {
+              "label": "3",
+              "type": "color",
+              "content": [
+                "id_p1_c17",
+                32,
+                17
+              ]
+            },
+            {
+              "label": "3 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b17",
+                33,
+                17
+              ]
+            },
+            {
+              "label": "4",
+              "type": "color",
+              "content": [
+                "id_p1_c18",
+                32,
+                18
+              ]
+            },
+            {
+              "label": "4 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b18",
+                33,
+                18
+              ]
+            },
+            {
+              "label": "5",
+              "type": "color",
+              "content": [
+                "id_p1_c19",
+                32,
+                19
+              ]
+            },
+            {
+              "label": "5 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b19",
+                33,
+                19
+              ]
+            },
+            {
+              "label": "6",
+              "type": "color",
+              "content": [
+                "id_p1_c20",
+                32,
+                20
+              ]
+            },
+            {
+              "label": "6 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b20",
+                33,
+                20
+              ]
+            },
+            {
+              "label": "7",
+              "type": "color",
+              "content": [
+                "id_p1_c21",
+                32,
+                21
+              ]
+            },
+            {
+              "label": "7 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b21",
+                33,
+                21
+              ]
+            },
+            {
+              "label": "8",
+              "type": "color",
+              "content": [
+                "id_p1_c22",
+                32,
+                22
+              ]
+            },
+            {
+              "label": "8 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b22",
+                33,
+                22
+              ]
+            },
+            {
+              "label": "9",
+              "type": "color",
+              "content": [
+                "id_p1_c23",
+                32,
+                23
+              ]
+            },
+            {
+              "label": "9 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b23",
+                33,
+                23
+              ]
+            },
+            {
+              "label": "0",
+              "type": "color",
+              "content": [
+                "id_p1_c24",
+                32,
+                24
+              ]
+            },
+            {
+              "label": "0 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b24",
+                33,
+                24
+              ]
+            },
+            {
+              "label": "Minus",
+              "type": "color",
+              "content": [
+                "id_p1_c25",
+                32,
+                25
+              ]
+            },
+            {
+              "label": "Minus Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b25",
+                33,
+                25
+              ]
+            },
+            {
+              "label": "Equal",
+              "type": "color",
+              "content": [
+                "id_p1_c26",
+                32,
+                26
+              ]
+            },
+            {
+              "label": "Equal Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b26",
+                33,
+                26
+              ]
+            },
+            {
+              "label": "Backspace",
+              "type": "color",
+              "content": [
+                "id_p1_c27",
+                32,
+                27
+              ]
+            },
+            {
+              "label": "Backspace Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b27",
+                33,
+                27
+              ]
+            },
+            {
+              "label": "Home",
+              "type": "color",
+              "content": [
+                "id_p1_c28",
+                32,
+                28
+              ]
+            },
+            {
+              "label": "Home Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b28",
+                33,
+                28
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Top Row",
+          "content": [
+            {
+              "label": "Tab",
+              "type": "color",
+              "content": [
+                "id_p1_c29",
+                32,
+                29
+              ]
+            },
+            {
+              "label": "Tab Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b29",
+                33,
+                29
+              ]
+            },
+            {
+              "label": "Q",
+              "type": "color",
+              "content": [
+                "id_p1_c30",
+                32,
+                30
+              ]
+            },
+            {
+              "label": "Q Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b30",
+                33,
+                30
+              ]
+            },
+            {
+              "label": "W",
+              "type": "color",
+              "content": [
+                "id_p1_c31",
+                32,
+                31
+              ]
+            },
+            {
+              "label": "W Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b31",
+                33,
+                31
+              ]
+            },
+            {
+              "label": "E",
+              "type": "color",
+              "content": [
+                "id_p1_c32",
+                32,
+                32
+              ]
+            },
+            {
+              "label": "E Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b32",
+                33,
+                32
+              ]
+            },
+            {
+              "label": "R",
+              "type": "color",
+              "content": [
+                "id_p1_c33",
+                32,
+                33
+              ]
+            },
+            {
+              "label": "R Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b33",
+                33,
+                33
+              ]
+            },
+            {
+              "label": "T",
+              "type": "color",
+              "content": [
+                "id_p1_c34",
+                32,
+                34
+              ]
+            },
+            {
+              "label": "T Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b34",
+                33,
+                34
+              ]
+            },
+            {
+              "label": "Y",
+              "type": "color",
+              "content": [
+                "id_p1_c35",
+                32,
+                35
+              ]
+            },
+            {
+              "label": "Y Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b35",
+                33,
+                35
+              ]
+            },
+            {
+              "label": "U",
+              "type": "color",
+              "content": [
+                "id_p1_c36",
+                32,
+                36
+              ]
+            },
+            {
+              "label": "U Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b36",
+                33,
+                36
+              ]
+            },
+            {
+              "label": "I",
+              "type": "color",
+              "content": [
+                "id_p1_c37",
+                32,
+                37
+              ]
+            },
+            {
+              "label": "I Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b37",
+                33,
+                37
+              ]
+            },
+            {
+              "label": "O",
+              "type": "color",
+              "content": [
+                "id_p1_c38",
+                32,
+                38
+              ]
+            },
+            {
+              "label": "O Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b38",
+                33,
+                38
+              ]
+            },
+            {
+              "label": "P",
+              "type": "color",
+              "content": [
+                "id_p1_c39",
+                32,
+                39
+              ]
+            },
+            {
+              "label": "P Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b39",
+                33,
+                39
+              ]
+            },
+            {
+              "label": "[",
+              "type": "color",
+              "content": [
+                "id_p1_c40",
+                32,
+                40
+              ]
+            },
+            {
+              "label": "[ Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b40",
+                33,
+                40
+              ]
+            },
+            {
+              "label": "]",
+              "type": "color",
+              "content": [
+                "id_p1_c41",
+                32,
+                41
+              ]
+            },
+            {
+              "label": "] Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b41",
+                33,
+                41
+              ]
+            },
+            {
+              "label": "Backslash",
+              "type": "color",
+              "content": [
+                "id_p1_c42",
+                32,
+                42
+              ]
+            },
+            {
+              "label": "Backslash Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b42",
+                33,
+                42
+              ]
+            },
+            {
+              "label": "PgUp",
+              "type": "color",
+              "content": [
+                "id_p1_c43",
+                32,
+                43
+              ]
+            },
+            {
+              "label": "PgUp Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b43",
+                33,
+                43
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Home Row",
+          "content": [
+            {
+              "label": "Caps",
+              "type": "color",
+              "content": [
+                "id_p1_c44",
+                32,
+                44
+              ]
+            },
+            {
+              "label": "Caps Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b44",
+                33,
+                44
+              ]
+            },
+            {
+              "label": "A",
+              "type": "color",
+              "content": [
+                "id_p1_c45",
+                32,
+                45
+              ]
+            },
+            {
+              "label": "A Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b45",
+                33,
+                45
+              ]
+            },
+            {
+              "label": "S",
+              "type": "color",
+              "content": [
+                "id_p1_c46",
+                32,
+                46
+              ]
+            },
+            {
+              "label": "S Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b46",
+                33,
+                46
+              ]
+            },
+            {
+              "label": "D",
+              "type": "color",
+              "content": [
+                "id_p1_c47",
+                32,
+                47
+              ]
+            },
+            {
+              "label": "D Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b47",
+                33,
+                47
+              ]
+            },
+            {
+              "label": "F",
+              "type": "color",
+              "content": [
+                "id_p1_c48",
+                32,
+                48
+              ]
+            },
+            {
+              "label": "F Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b48",
+                33,
+                48
+              ]
+            },
+            {
+              "label": "G",
+              "type": "color",
+              "content": [
+                "id_p1_c49",
+                32,
+                49
+              ]
+            },
+            {
+              "label": "G Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b49",
+                33,
+                49
+              ]
+            },
+            {
+              "label": "H",
+              "type": "color",
+              "content": [
+                "id_p1_c50",
+                32,
+                50
+              ]
+            },
+            {
+              "label": "H Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b50",
+                33,
+                50
+              ]
+            },
+            {
+              "label": "J",
+              "type": "color",
+              "content": [
+                "id_p1_c51",
+                32,
+                51
+              ]
+            },
+            {
+              "label": "J Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b51",
+                33,
+                51
+              ]
+            },
+            {
+              "label": "K",
+              "type": "color",
+              "content": [
+                "id_p1_c52",
+                32,
+                52
+              ]
+            },
+            {
+              "label": "K Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b52",
+                33,
+                52
+              ]
+            },
+            {
+              "label": "L",
+              "type": "color",
+              "content": [
+                "id_p1_c53",
+                32,
+                53
+              ]
+            },
+            {
+              "label": "L Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b53",
+                33,
+                53
+              ]
+            },
+            {
+              "label": "Semicolon",
+              "type": "color",
+              "content": [
+                "id_p1_c54",
+                32,
+                54
+              ]
+            },
+            {
+              "label": "Semicolon Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b54",
+                33,
+                54
+              ]
+            },
+            {
+              "label": "Quote",
+              "type": "color",
+              "content": [
+                "id_p1_c55",
+                32,
+                55
+              ]
+            },
+            {
+              "label": "Quote Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b55",
+                33,
+                55
+              ]
+            },
+            {
+              "label": "Enter",
+              "type": "color",
+              "content": [
+                "id_p1_c56",
+                32,
+                56
+              ]
+            },
+            {
+              "label": "Enter Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b56",
+                33,
+                56
+              ]
+            },
+            {
+              "label": "PgDn",
+              "type": "color",
+              "content": [
+                "id_p1_c57",
+                32,
+                57
+              ]
+            },
+            {
+              "label": "PgDn Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b57",
+                33,
+                57
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Bottom Row",
+          "content": [
+            {
+              "label": "LShift",
+              "type": "color",
+              "content": [
+                "id_p1_c58",
+                32,
+                58
+              ]
+            },
+            {
+              "label": "LShift Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b58",
+                33,
+                58
+              ]
+            },
+            {
+              "label": "Z",
+              "type": "color",
+              "content": [
+                "id_p1_c59",
+                32,
+                59
+              ]
+            },
+            {
+              "label": "Z Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b59",
+                33,
+                59
+              ]
+            },
+            {
+              "label": "X",
+              "type": "color",
+              "content": [
+                "id_p1_c60",
+                32,
+                60
+              ]
+            },
+            {
+              "label": "X Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b60",
+                33,
+                60
+              ]
+            },
+            {
+              "label": "C",
+              "type": "color",
+              "content": [
+                "id_p1_c61",
+                32,
+                61
+              ]
+            },
+            {
+              "label": "C Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b61",
+                33,
+                61
+              ]
+            },
+            {
+              "label": "V",
+              "type": "color",
+              "content": [
+                "id_p1_c62",
+                32,
+                62
+              ]
+            },
+            {
+              "label": "V Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b62",
+                33,
+                62
+              ]
+            },
+            {
+              "label": "B",
+              "type": "color",
+              "content": [
+                "id_p1_c63",
+                32,
+                63
+              ]
+            },
+            {
+              "label": "B Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b63",
+                33,
+                63
+              ]
+            },
+            {
+              "label": "N",
+              "type": "color",
+              "content": [
+                "id_p1_c64",
+                32,
+                64
+              ]
+            },
+            {
+              "label": "N Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b64",
+                33,
+                64
+              ]
+            },
+            {
+              "label": "M",
+              "type": "color",
+              "content": [
+                "id_p1_c65",
+                32,
+                65
+              ]
+            },
+            {
+              "label": "M Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b65",
+                33,
+                65
+              ]
+            },
+            {
+              "label": "Comma",
+              "type": "color",
+              "content": [
+                "id_p1_c66",
+                32,
+                66
+              ]
+            },
+            {
+              "label": "Comma Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b66",
+                33,
+                66
+              ]
+            },
+            {
+              "label": "Period",
+              "type": "color",
+              "content": [
+                "id_p1_c67",
+                32,
+                67
+              ]
+            },
+            {
+              "label": "Period Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b67",
+                33,
+                67
+              ]
+            },
+            {
+              "label": "Slash",
+              "type": "color",
+              "content": [
+                "id_p1_c68",
+                32,
+                68
+              ]
+            },
+            {
+              "label": "Slash Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b68",
+                33,
+                68
+              ]
+            },
+            {
+              "label": "RShift",
+              "type": "color",
+              "content": [
+                "id_p1_c69",
+                32,
+                69
+              ]
+            },
+            {
+              "label": "RShift Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b69",
+                33,
+                69
+              ]
+            },
+            {
+              "label": "Up",
+              "type": "color",
+              "content": [
+                "id_p1_c70",
+                32,
+                70
+              ]
+            },
+            {
+              "label": "Up Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b70",
+                33,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Modifier Row",
+          "content": [
+            {
+              "label": "LCtrl",
+              "type": "color",
+              "content": [
+                "id_p1_c71",
+                32,
+                71
+              ]
+            },
+            {
+              "label": "LCtrl Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b71",
+                33,
+                71
+              ]
+            },
+            {
+              "label": "Fn",
+              "type": "color",
+              "content": [
+                "id_p1_c72",
+                32,
+                72
+              ]
+            },
+            {
+              "label": "Fn Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b72",
+                33,
+                72
+              ]
+            },
+            {
+              "label": "Fn",
+              "type": "color",
+              "content": [
+                "id_p1_c73",
+                32,
+                73
+              ]
+            },
+            {
+              "label": "Fn Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b73",
+                33,
+                73
+              ]
+            },
+            {
+              "label": "Space",
+              "type": "color",
+              "content": [
+                "id_p1_c74",
+                32,
+                74
+              ]
+            },
+            {
+              "label": "Space Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b74",
+                33,
+                74
+              ]
+            },
+            {
+              "label": "Fn",
+              "type": "color",
+              "content": [
+                "id_p1_c75",
+                32,
+                75
+              ]
+            },
+            {
+              "label": "Fn Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b75",
+                33,
+                75
+              ]
+            },
+            {
+              "label": "Fn2",
+              "type": "color",
+              "content": [
+                "id_p1_c76",
+                32,
+                76
+              ]
+            },
+            {
+              "label": "Fn2 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b76",
+                33,
+                76
+              ]
+            },
+            {
+              "label": "RCtrl",
+              "type": "color",
+              "content": [
+                "id_p1_c77",
+                32,
+                77
+              ]
+            },
+            {
+              "label": "RCtrl Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b77",
+                33,
+                77
+              ]
+            },
+            {
+              "label": "Left",
+              "type": "color",
+              "content": [
+                "id_p1_c78",
+                32,
+                78
+              ]
+            },
+            {
+              "label": "Left Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b78",
+                33,
+                78
+              ]
+            },
+            {
+              "label": "Down",
+              "type": "color",
+              "content": [
+                "id_p1_c79",
+                32,
+                79
+              ]
+            },
+            {
+              "label": "Down Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b79",
+                33,
+                79
+              ]
+            },
+            {
+              "label": "Right",
+              "type": "color",
+              "content": [
+                "id_p1_c80",
+                32,
+                80
+              ]
+            },
+            {
+              "label": "Right Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p1_b80",
+                33,
+                80
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Custom 2",
+      "content": [
+        {
+          "label": "All Keys",
+          "content": [
+            {
+              "label": "Set All Colors",
+              "type": "color",
+              "content": [
+                "id_p2_fillc",
+                34,
+                240
+              ]
+            },
+            {
+              "label": "Set All Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_fillb",
+                35,
+                240
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Function Row",
+          "content": [
+            {
+              "label": "Esc",
+              "type": "color",
+              "content": [
+                "id_p2_c0",
+                34,
+                0
+              ]
+            },
+            {
+              "label": "Esc Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b0",
+                35,
+                0
+              ]
+            },
+            {
+              "label": "F1",
+              "type": "color",
+              "content": [
+                "id_p2_c1",
+                34,
+                1
+              ]
+            },
+            {
+              "label": "F1 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b1",
+                35,
+                1
+              ]
+            },
+            {
+              "label": "F2",
+              "type": "color",
+              "content": [
+                "id_p2_c2",
+                34,
+                2
+              ]
+            },
+            {
+              "label": "F2 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b2",
+                35,
+                2
+              ]
+            },
+            {
+              "label": "F3",
+              "type": "color",
+              "content": [
+                "id_p2_c3",
+                34,
+                3
+              ]
+            },
+            {
+              "label": "F3 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b3",
+                35,
+                3
+              ]
+            },
+            {
+              "label": "F4",
+              "type": "color",
+              "content": [
+                "id_p2_c4",
+                34,
+                4
+              ]
+            },
+            {
+              "label": "F4 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b4",
+                35,
+                4
+              ]
+            },
+            {
+              "label": "F5",
+              "type": "color",
+              "content": [
+                "id_p2_c5",
+                34,
+                5
+              ]
+            },
+            {
+              "label": "F5 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b5",
+                35,
+                5
+              ]
+            },
+            {
+              "label": "F6",
+              "type": "color",
+              "content": [
+                "id_p2_c6",
+                34,
+                6
+              ]
+            },
+            {
+              "label": "F6 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b6",
+                35,
+                6
+              ]
+            },
+            {
+              "label": "F7",
+              "type": "color",
+              "content": [
+                "id_p2_c7",
+                34,
+                7
+              ]
+            },
+            {
+              "label": "F7 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b7",
+                35,
+                7
+              ]
+            },
+            {
+              "label": "F8",
+              "type": "color",
+              "content": [
+                "id_p2_c8",
+                34,
+                8
+              ]
+            },
+            {
+              "label": "F8 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b8",
+                35,
+                8
+              ]
+            },
+            {
+              "label": "F9",
+              "type": "color",
+              "content": [
+                "id_p2_c9",
+                34,
+                9
+              ]
+            },
+            {
+              "label": "F9 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b9",
+                35,
+                9
+              ]
+            },
+            {
+              "label": "F10",
+              "type": "color",
+              "content": [
+                "id_p2_c10",
+                34,
+                10
+              ]
+            },
+            {
+              "label": "F10 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b10",
+                35,
+                10
+              ]
+            },
+            {
+              "label": "F11",
+              "type": "color",
+              "content": [
+                "id_p2_c11",
+                34,
+                11
+              ]
+            },
+            {
+              "label": "F11 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b11",
+                35,
+                11
+              ]
+            },
+            {
+              "label": "F12",
+              "type": "color",
+              "content": [
+                "id_p2_c12",
+                34,
+                12
+              ]
+            },
+            {
+              "label": "F12 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b12",
+                35,
+                12
+              ]
+            },
+            {
+              "label": "Delete",
+              "type": "color",
+              "content": [
+                "id_p2_c13",
+                34,
+                13
+              ]
+            },
+            {
+              "label": "Delete Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b13",
+                35,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Number Row",
+          "content": [
+            {
+              "label": "Grave",
+              "type": "color",
+              "content": [
+                "id_p2_c14",
+                34,
+                14
+              ]
+            },
+            {
+              "label": "Grave Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b14",
+                35,
+                14
+              ]
+            },
+            {
+              "label": "1",
+              "type": "color",
+              "content": [
+                "id_p2_c15",
+                34,
+                15
+              ]
+            },
+            {
+              "label": "1 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b15",
+                35,
+                15
+              ]
+            },
+            {
+              "label": "2",
+              "type": "color",
+              "content": [
+                "id_p2_c16",
+                34,
+                16
+              ]
+            },
+            {
+              "label": "2 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b16",
+                35,
+                16
+              ]
+            },
+            {
+              "label": "3",
+              "type": "color",
+              "content": [
+                "id_p2_c17",
+                34,
+                17
+              ]
+            },
+            {
+              "label": "3 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b17",
+                35,
+                17
+              ]
+            },
+            {
+              "label": "4",
+              "type": "color",
+              "content": [
+                "id_p2_c18",
+                34,
+                18
+              ]
+            },
+            {
+              "label": "4 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b18",
+                35,
+                18
+              ]
+            },
+            {
+              "label": "5",
+              "type": "color",
+              "content": [
+                "id_p2_c19",
+                34,
+                19
+              ]
+            },
+            {
+              "label": "5 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b19",
+                35,
+                19
+              ]
+            },
+            {
+              "label": "6",
+              "type": "color",
+              "content": [
+                "id_p2_c20",
+                34,
+                20
+              ]
+            },
+            {
+              "label": "6 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b20",
+                35,
+                20
+              ]
+            },
+            {
+              "label": "7",
+              "type": "color",
+              "content": [
+                "id_p2_c21",
+                34,
+                21
+              ]
+            },
+            {
+              "label": "7 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b21",
+                35,
+                21
+              ]
+            },
+            {
+              "label": "8",
+              "type": "color",
+              "content": [
+                "id_p2_c22",
+                34,
+                22
+              ]
+            },
+            {
+              "label": "8 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b22",
+                35,
+                22
+              ]
+            },
+            {
+              "label": "9",
+              "type": "color",
+              "content": [
+                "id_p2_c23",
+                34,
+                23
+              ]
+            },
+            {
+              "label": "9 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b23",
+                35,
+                23
+              ]
+            },
+            {
+              "label": "0",
+              "type": "color",
+              "content": [
+                "id_p2_c24",
+                34,
+                24
+              ]
+            },
+            {
+              "label": "0 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b24",
+                35,
+                24
+              ]
+            },
+            {
+              "label": "Minus",
+              "type": "color",
+              "content": [
+                "id_p2_c25",
+                34,
+                25
+              ]
+            },
+            {
+              "label": "Minus Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b25",
+                35,
+                25
+              ]
+            },
+            {
+              "label": "Equal",
+              "type": "color",
+              "content": [
+                "id_p2_c26",
+                34,
+                26
+              ]
+            },
+            {
+              "label": "Equal Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b26",
+                35,
+                26
+              ]
+            },
+            {
+              "label": "Backspace",
+              "type": "color",
+              "content": [
+                "id_p2_c27",
+                34,
+                27
+              ]
+            },
+            {
+              "label": "Backspace Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b27",
+                35,
+                27
+              ]
+            },
+            {
+              "label": "Home",
+              "type": "color",
+              "content": [
+                "id_p2_c28",
+                34,
+                28
+              ]
+            },
+            {
+              "label": "Home Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b28",
+                35,
+                28
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Top Row",
+          "content": [
+            {
+              "label": "Tab",
+              "type": "color",
+              "content": [
+                "id_p2_c29",
+                34,
+                29
+              ]
+            },
+            {
+              "label": "Tab Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b29",
+                35,
+                29
+              ]
+            },
+            {
+              "label": "Q",
+              "type": "color",
+              "content": [
+                "id_p2_c30",
+                34,
+                30
+              ]
+            },
+            {
+              "label": "Q Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b30",
+                35,
+                30
+              ]
+            },
+            {
+              "label": "W",
+              "type": "color",
+              "content": [
+                "id_p2_c31",
+                34,
+                31
+              ]
+            },
+            {
+              "label": "W Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b31",
+                35,
+                31
+              ]
+            },
+            {
+              "label": "E",
+              "type": "color",
+              "content": [
+                "id_p2_c32",
+                34,
+                32
+              ]
+            },
+            {
+              "label": "E Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b32",
+                35,
+                32
+              ]
+            },
+            {
+              "label": "R",
+              "type": "color",
+              "content": [
+                "id_p2_c33",
+                34,
+                33
+              ]
+            },
+            {
+              "label": "R Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b33",
+                35,
+                33
+              ]
+            },
+            {
+              "label": "T",
+              "type": "color",
+              "content": [
+                "id_p2_c34",
+                34,
+                34
+              ]
+            },
+            {
+              "label": "T Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b34",
+                35,
+                34
+              ]
+            },
+            {
+              "label": "Y",
+              "type": "color",
+              "content": [
+                "id_p2_c35",
+                34,
+                35
+              ]
+            },
+            {
+              "label": "Y Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b35",
+                35,
+                35
+              ]
+            },
+            {
+              "label": "U",
+              "type": "color",
+              "content": [
+                "id_p2_c36",
+                34,
+                36
+              ]
+            },
+            {
+              "label": "U Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b36",
+                35,
+                36
+              ]
+            },
+            {
+              "label": "I",
+              "type": "color",
+              "content": [
+                "id_p2_c37",
+                34,
+                37
+              ]
+            },
+            {
+              "label": "I Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b37",
+                35,
+                37
+              ]
+            },
+            {
+              "label": "O",
+              "type": "color",
+              "content": [
+                "id_p2_c38",
+                34,
+                38
+              ]
+            },
+            {
+              "label": "O Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b38",
+                35,
+                38
+              ]
+            },
+            {
+              "label": "P",
+              "type": "color",
+              "content": [
+                "id_p2_c39",
+                34,
+                39
+              ]
+            },
+            {
+              "label": "P Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b39",
+                35,
+                39
+              ]
+            },
+            {
+              "label": "[",
+              "type": "color",
+              "content": [
+                "id_p2_c40",
+                34,
+                40
+              ]
+            },
+            {
+              "label": "[ Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b40",
+                35,
+                40
+              ]
+            },
+            {
+              "label": "]",
+              "type": "color",
+              "content": [
+                "id_p2_c41",
+                34,
+                41
+              ]
+            },
+            {
+              "label": "] Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b41",
+                35,
+                41
+              ]
+            },
+            {
+              "label": "Backslash",
+              "type": "color",
+              "content": [
+                "id_p2_c42",
+                34,
+                42
+              ]
+            },
+            {
+              "label": "Backslash Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b42",
+                35,
+                42
+              ]
+            },
+            {
+              "label": "PgUp",
+              "type": "color",
+              "content": [
+                "id_p2_c43",
+                34,
+                43
+              ]
+            },
+            {
+              "label": "PgUp Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b43",
+                35,
+                43
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Home Row",
+          "content": [
+            {
+              "label": "Caps",
+              "type": "color",
+              "content": [
+                "id_p2_c44",
+                34,
+                44
+              ]
+            },
+            {
+              "label": "Caps Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b44",
+                35,
+                44
+              ]
+            },
+            {
+              "label": "A",
+              "type": "color",
+              "content": [
+                "id_p2_c45",
+                34,
+                45
+              ]
+            },
+            {
+              "label": "A Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b45",
+                35,
+                45
+              ]
+            },
+            {
+              "label": "S",
+              "type": "color",
+              "content": [
+                "id_p2_c46",
+                34,
+                46
+              ]
+            },
+            {
+              "label": "S Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b46",
+                35,
+                46
+              ]
+            },
+            {
+              "label": "D",
+              "type": "color",
+              "content": [
+                "id_p2_c47",
+                34,
+                47
+              ]
+            },
+            {
+              "label": "D Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b47",
+                35,
+                47
+              ]
+            },
+            {
+              "label": "F",
+              "type": "color",
+              "content": [
+                "id_p2_c48",
+                34,
+                48
+              ]
+            },
+            {
+              "label": "F Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b48",
+                35,
+                48
+              ]
+            },
+            {
+              "label": "G",
+              "type": "color",
+              "content": [
+                "id_p2_c49",
+                34,
+                49
+              ]
+            },
+            {
+              "label": "G Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b49",
+                35,
+                49
+              ]
+            },
+            {
+              "label": "H",
+              "type": "color",
+              "content": [
+                "id_p2_c50",
+                34,
+                50
+              ]
+            },
+            {
+              "label": "H Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b50",
+                35,
+                50
+              ]
+            },
+            {
+              "label": "J",
+              "type": "color",
+              "content": [
+                "id_p2_c51",
+                34,
+                51
+              ]
+            },
+            {
+              "label": "J Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b51",
+                35,
+                51
+              ]
+            },
+            {
+              "label": "K",
+              "type": "color",
+              "content": [
+                "id_p2_c52",
+                34,
+                52
+              ]
+            },
+            {
+              "label": "K Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b52",
+                35,
+                52
+              ]
+            },
+            {
+              "label": "L",
+              "type": "color",
+              "content": [
+                "id_p2_c53",
+                34,
+                53
+              ]
+            },
+            {
+              "label": "L Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b53",
+                35,
+                53
+              ]
+            },
+            {
+              "label": "Semicolon",
+              "type": "color",
+              "content": [
+                "id_p2_c54",
+                34,
+                54
+              ]
+            },
+            {
+              "label": "Semicolon Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b54",
+                35,
+                54
+              ]
+            },
+            {
+              "label": "Quote",
+              "type": "color",
+              "content": [
+                "id_p2_c55",
+                34,
+                55
+              ]
+            },
+            {
+              "label": "Quote Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b55",
+                35,
+                55
+              ]
+            },
+            {
+              "label": "Enter",
+              "type": "color",
+              "content": [
+                "id_p2_c56",
+                34,
+                56
+              ]
+            },
+            {
+              "label": "Enter Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b56",
+                35,
+                56
+              ]
+            },
+            {
+              "label": "PgDn",
+              "type": "color",
+              "content": [
+                "id_p2_c57",
+                34,
+                57
+              ]
+            },
+            {
+              "label": "PgDn Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b57",
+                35,
+                57
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Bottom Row",
+          "content": [
+            {
+              "label": "LShift",
+              "type": "color",
+              "content": [
+                "id_p2_c58",
+                34,
+                58
+              ]
+            },
+            {
+              "label": "LShift Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b58",
+                35,
+                58
+              ]
+            },
+            {
+              "label": "Z",
+              "type": "color",
+              "content": [
+                "id_p2_c59",
+                34,
+                59
+              ]
+            },
+            {
+              "label": "Z Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b59",
+                35,
+                59
+              ]
+            },
+            {
+              "label": "X",
+              "type": "color",
+              "content": [
+                "id_p2_c60",
+                34,
+                60
+              ]
+            },
+            {
+              "label": "X Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b60",
+                35,
+                60
+              ]
+            },
+            {
+              "label": "C",
+              "type": "color",
+              "content": [
+                "id_p2_c61",
+                34,
+                61
+              ]
+            },
+            {
+              "label": "C Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b61",
+                35,
+                61
+              ]
+            },
+            {
+              "label": "V",
+              "type": "color",
+              "content": [
+                "id_p2_c62",
+                34,
+                62
+              ]
+            },
+            {
+              "label": "V Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b62",
+                35,
+                62
+              ]
+            },
+            {
+              "label": "B",
+              "type": "color",
+              "content": [
+                "id_p2_c63",
+                34,
+                63
+              ]
+            },
+            {
+              "label": "B Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b63",
+                35,
+                63
+              ]
+            },
+            {
+              "label": "N",
+              "type": "color",
+              "content": [
+                "id_p2_c64",
+                34,
+                64
+              ]
+            },
+            {
+              "label": "N Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b64",
+                35,
+                64
+              ]
+            },
+            {
+              "label": "M",
+              "type": "color",
+              "content": [
+                "id_p2_c65",
+                34,
+                65
+              ]
+            },
+            {
+              "label": "M Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b65",
+                35,
+                65
+              ]
+            },
+            {
+              "label": "Comma",
+              "type": "color",
+              "content": [
+                "id_p2_c66",
+                34,
+                66
+              ]
+            },
+            {
+              "label": "Comma Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b66",
+                35,
+                66
+              ]
+            },
+            {
+              "label": "Period",
+              "type": "color",
+              "content": [
+                "id_p2_c67",
+                34,
+                67
+              ]
+            },
+            {
+              "label": "Period Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b67",
+                35,
+                67
+              ]
+            },
+            {
+              "label": "Slash",
+              "type": "color",
+              "content": [
+                "id_p2_c68",
+                34,
+                68
+              ]
+            },
+            {
+              "label": "Slash Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b68",
+                35,
+                68
+              ]
+            },
+            {
+              "label": "RShift",
+              "type": "color",
+              "content": [
+                "id_p2_c69",
+                34,
+                69
+              ]
+            },
+            {
+              "label": "RShift Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b69",
+                35,
+                69
+              ]
+            },
+            {
+              "label": "Up",
+              "type": "color",
+              "content": [
+                "id_p2_c70",
+                34,
+                70
+              ]
+            },
+            {
+              "label": "Up Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b70",
+                35,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Modifier Row",
+          "content": [
+            {
+              "label": "LCtrl",
+              "type": "color",
+              "content": [
+                "id_p2_c71",
+                34,
+                71
+              ]
+            },
+            {
+              "label": "LCtrl Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b71",
+                35,
+                71
+              ]
+            },
+            {
+              "label": "Fn",
+              "type": "color",
+              "content": [
+                "id_p2_c72",
+                34,
+                72
+              ]
+            },
+            {
+              "label": "Fn Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b72",
+                35,
+                72
+              ]
+            },
+            {
+              "label": "Fn",
+              "type": "color",
+              "content": [
+                "id_p2_c73",
+                34,
+                73
+              ]
+            },
+            {
+              "label": "Fn Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b73",
+                35,
+                73
+              ]
+            },
+            {
+              "label": "Space",
+              "type": "color",
+              "content": [
+                "id_p2_c74",
+                34,
+                74
+              ]
+            },
+            {
+              "label": "Space Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b74",
+                35,
+                74
+              ]
+            },
+            {
+              "label": "Fn",
+              "type": "color",
+              "content": [
+                "id_p2_c75",
+                34,
+                75
+              ]
+            },
+            {
+              "label": "Fn Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b75",
+                35,
+                75
+              ]
+            },
+            {
+              "label": "Fn2",
+              "type": "color",
+              "content": [
+                "id_p2_c76",
+                34,
+                76
+              ]
+            },
+            {
+              "label": "Fn2 Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b76",
+                35,
+                76
+              ]
+            },
+            {
+              "label": "RCtrl",
+              "type": "color",
+              "content": [
+                "id_p2_c77",
+                34,
+                77
+              ]
+            },
+            {
+              "label": "RCtrl Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b77",
+                35,
+                77
+              ]
+            },
+            {
+              "label": "Left",
+              "type": "color",
+              "content": [
+                "id_p2_c78",
+                34,
+                78
+              ]
+            },
+            {
+              "label": "Left Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b78",
+                35,
+                78
+              ]
+            },
+            {
+              "label": "Down",
+              "type": "color",
+              "content": [
+                "id_p2_c79",
+                34,
+                79
+              ]
+            },
+            {
+              "label": "Down Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b79",
+                35,
+                79
+              ]
+            },
+            {
+              "label": "Right",
+              "type": "color",
+              "content": [
+                "id_p2_c80",
+                34,
+                80
+              ]
+            },
+            {
+              "label": "Right Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_p2_b80",
+                35,
+                80
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Knob",
+      "content": [
+        {
+          "label": "Active",
+          "content": [
+            {
+              "label": "Active Profile",
+              "type": "dropdown",
+              "content": [
+                "id_knob_active",
+                17,
+                1
+              ],
+              "options": [
+                [
+                  "Custom 1",
+                  1
+                ],
+                [
+                  "Custom 2",
+                  2
+                ],
+                [
+                  "Custom 3",
+                  3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Custom 1",
+          "content": [
+            {
+              "label": "Function",
+              "type": "dropdown",
+              "content": [
+                "id_knob_f1",
+                17,
+                3
+              ],
+              "options": [
+                [
+                  "Disabled",
+                  0
+                ],
+                [
+                  "Volume",
+                  1
+                ],
+                [
+                  "Vertical Scroll",
+                  2
+                ],
+                [
+                  "Horizontal Scroll",
+                  3
+                ]
+              ]
+            },
+            {
+              "label": "Ring Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_knob_bri1",
+                17,
+                6
+              ]
+            },
+            {
+              "label": "Top",
+              "type": "color",
+              "content": [
+                "id_knob_c1_0",
+                17,
+                16
+              ]
+            },
+            {
+              "label": "Upper Right",
+              "type": "color",
+              "content": [
+                "id_knob_c1_1",
+                17,
+                17
+              ]
+            },
+            {
+              "label": "Lower Right",
+              "type": "color",
+              "content": [
+                "id_knob_c1_2",
+                17,
+                18
+              ]
+            },
+            {
+              "label": "Bottom",
+              "type": "color",
+              "content": [
+                "id_knob_c1_3",
+                17,
+                19
+              ]
+            },
+            {
+              "label": "Lower Left",
+              "type": "color",
+              "content": [
+                "id_knob_c1_4",
+                17,
+                20
+              ]
+            },
+            {
+              "label": "Left",
+              "type": "color",
+              "content": [
+                "id_knob_c1_5",
+                17,
+                21
+              ]
+            },
+            {
+              "label": "Upper Left",
+              "type": "color",
+              "content": [
+                "id_knob_c1_6",
+                17,
+                22
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Custom 2",
+          "content": [
+            {
+              "label": "Function",
+              "type": "dropdown",
+              "content": [
+                "id_knob_f2",
+                17,
+                4
+              ],
+              "options": [
+                [
+                  "Disabled",
+                  0
+                ],
+                [
+                  "Volume",
+                  1
+                ],
+                [
+                  "Vertical Scroll",
+                  2
+                ],
+                [
+                  "Horizontal Scroll",
+                  3
+                ]
+              ]
+            },
+            {
+              "label": "Ring Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_knob_bri2",
+                17,
+                7
+              ]
+            },
+            {
+              "label": "Top",
+              "type": "color",
+              "content": [
+                "id_knob_c2_0",
+                17,
+                32
+              ]
+            },
+            {
+              "label": "Upper Right",
+              "type": "color",
+              "content": [
+                "id_knob_c2_1",
+                17,
+                33
+              ]
+            },
+            {
+              "label": "Lower Right",
+              "type": "color",
+              "content": [
+                "id_knob_c2_2",
+                17,
+                34
+              ]
+            },
+            {
+              "label": "Bottom",
+              "type": "color",
+              "content": [
+                "id_knob_c2_3",
+                17,
+                35
+              ]
+            },
+            {
+              "label": "Lower Left",
+              "type": "color",
+              "content": [
+                "id_knob_c2_4",
+                17,
+                36
+              ]
+            },
+            {
+              "label": "Left",
+              "type": "color",
+              "content": [
+                "id_knob_c2_5",
+                17,
+                37
+              ]
+            },
+            {
+              "label": "Upper Left",
+              "type": "color",
+              "content": [
+                "id_knob_c2_6",
+                17,
+                38
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Custom 3",
+          "content": [
+            {
+              "label": "Function",
+              "type": "dropdown",
+              "content": [
+                "id_knob_f3",
+                17,
+                5
+              ],
+              "options": [
+                [
+                  "Disabled",
+                  0
+                ],
+                [
+                  "Volume",
+                  1
+                ],
+                [
+                  "Vertical Scroll",
+                  2
+                ],
+                [
+                  "Horizontal Scroll",
+                  3
+                ]
+              ]
+            },
+            {
+              "label": "Ring Brightness",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_knob_bri3",
+                17,
+                8
+              ]
+            },
+            {
+              "label": "Top",
+              "type": "color",
+              "content": [
+                "id_knob_c3_0",
+                17,
+                48
+              ]
+            },
+            {
+              "label": "Upper Right",
+              "type": "color",
+              "content": [
+                "id_knob_c3_1",
+                17,
+                49
+              ]
+            },
+            {
+              "label": "Lower Right",
+              "type": "color",
+              "content": [
+                "id_knob_c3_2",
+                17,
+                50
+              ]
+            },
+            {
+              "label": "Bottom",
+              "type": "color",
+              "content": [
+                "id_knob_c3_3",
+                17,
+                51
+              ]
+            },
+            {
+              "label": "Lower Left",
+              "type": "color",
+              "content": [
+                "id_knob_c3_4",
+                17,
+                52
+              ]
+            },
+            {
+              "label": "Left",
+              "type": "color",
+              "content": [
+                "id_knob_c3_5",
+                17,
+                53
+              ]
+            },
+            {
+              "label": "Upper Left",
+              "type": "color",
+              "content": [
+                "id_knob_c3_6",
+                17,
+                54
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "customKeycodes": [
+    {
+      "name": "Left Option",
+      "title": "Left Option",
+      "shortName": "LOpt"
+    },
+    {
+      "name": "Right Option",
+      "title": "Right Option",
+      "shortName": "ROpt"
+    },
+    {
+      "name": "Left Cmd",
+      "title": "Left Command",
+      "shortName": "LCmd"
+    },
+    {
+      "name": "Right Cmd",
+      "title": "Right Command",
+      "shortName": "RCmd"
+    },
+    {
+      "name": "Misson Control",
+      "title": "Misson Control in Mac",
+      "shortName": "MCtl"
+    },
+    {
+      "name": "Lanuch Pad",
+      "title": "Lanuch Pad in Windows",
+      "shortName": "LPad"
+    },
+    {
+      "name": "Task View",
+      "title": "Task View in Windows",
+      "shortName": "Task"
+    },
+    {
+      "name": "File Explorer",
+      "title": "File Explorer in Windows",
+      "shortName": "File"
+    },
+    {
+      "name": "Screen shot",
+      "title": "Screenshot in macOS",
+      "shortName": "SShot"
+    },
+    {
+      "name": "Cortana",
+      "title": "Cortana in Windows",
+      "shortName": "Cortana"
+    },
+    {
+      "name": "Siri",
+      "title": "Siri in macOS",
+      "shortName": "Siri"
+    },
+    {
+      "name": "Amplify Windows",
+      "title": "Amplify Windows",
+      "shortName": "Wdbg"
+    },
+    {
+      "name": "microphone off ",
+      "title": "turn off microphone",
+      "shortName": "Mcof"
+    },
+    {
+      "name": "Bluetooth Host 1",
+      "title": "Bluetooth Host 1",
+      "shortName": "BTH1"
+    },
+    {
+      "name": "Bluetooth Host 2",
+      "title": "Bluetooth Host 2",
+      "shortName": "BTH2"
+    },
+    {
+      "name": "Bluetooth Host 3",
+      "title": "Bluetooth Host 3",
+      "shortName": "BTH3"
+    },
+    {
+      "name": "2.4G",
+      "title": "2.4G",
+      "shortName": "2.4G"
+    },
+    {
+      "name": "Battery Level",
+      "title": "Show battery level",
+      "shortName": "Batt"
+    },
+    {
+      "name": "Return Windows",
+      "title": "kc_boss",
+      "shortName": "Boss"
+    },
+    {
+      "name": "Btn mode change",
+      "title": "Changr btn mode",
+      "shortName": "Bmdc"
+    },
+    {
+      "name": "Btn lighting off",
+      "title": "turn off btn light",
+      "shortName": "Btof"
+    }
+  ],
+  "matrix": {
+    "rows": 6,
+    "cols": 15
+  },
+  "layouts": {
+    "keymap": [
+      [
+        {
+          "c": "#777777"
+        },
+        "0, 0",
+        {
+          "x": 0.25,
+          "c": "#cccccc"
+        },
+        "0, 1",
+        "0, 2",
+        "0, 3",
+        "0, 4",
+        {
+          "x": 0.25,
+          "c": "#aaaaaa"
+        },
+        "0, 5",
+        "0, 6",
+        "0, 7",
+        "0, 8",
+        {
+          "x": 0.25,
+          "c": "#cccccc"
+        },
+        "0, 9",
+        "0, 10",
+        "0, 11",
+        "0, 12",
+        {
+          "x": 0.25,
+          "c": "#aaaaaa"
+        },
+        "0, 13",
+        {
+          "x": 0.25,
+          "c": "#cccccc"
+        },
+        "0, 14\n\n\n\n\n\n\n\n\ne0"
+      ],
+      [
+        {
+          "y": 0.25
+        },
+        "1, 0",
+        "1, 1",
+        "1, 2",
+        "1, 3",
+        "1, 4",
+        "1, 5",
+        "1, 6",
+        "1, 7",
+        "1, 8",
+        "1, 9",
+        "1, 10",
+        "1, 11",
+        "1, 12",
+        {
+          "w": 2,
+          "c": "#aaaaaa"
+        },
+        "1, 13",
+        {
+          "x": 0.25
+        },
+        "1, 14"
+      ],
+      [
+        {
+          "w": 1.5,
+          "c": "#aaaaaa"
+        },
+        "2, 0",
+        {
+          "c": "#cccccc"
+        },
+        "2, 1",
+        "2, 2",
+        "2, 3",
+        "2, 4",
+        "2, 5",
+        "2, 6",
+        "2, 7",
+        "2, 8",
+        "2, 9",
+        "2, 10",
+        "2, 11",
+        "2, 12",
+        {
+          "w": 1.5,
+          "c": "#aaaaaa"
+        },
+        "2, 13",
+        {
+          "x": 0.25
+        },
+        "2, 14"
+      ],
+      [
+        {
+          "w": 1.75,
+          "c": "#aaaaaa"
+        },
+        "3, 0",
+        {
+          "c": "#cccccc"
+        },
+        "3, 1",
+        "3, 2",
+        "3, 3",
+        "3, 4",
+        "3, 5",
+        "3, 6",
+        "3, 7",
+        "3, 8",
+        "3, 9",
+        "3, 10",
+        "3, 11",
+        {
+          "w": 2.25,
+          "c": "#aaaaaa"
+        },
+        "3, 13",
+        {
+          "x": 0.25
+        },
+        "3, 14"
+      ],
+      [
+        {
+          "w": 2.25
+        },
+        "4, 0",
+        {
+          "c": "#cccccc"
+        },
+        "4, 2",
+        "4, 3",
+        "4, 4",
+        "4, 5",
+        "4, 6",
+        "4, 7",
+        "4, 8",
+        "4, 9",
+        "4, 10",
+        "4, 11",
+        {
+          "w": 1.75,
+          "c": "#aaaaaa"
+        },
+        "4, 12",
+        {
+          "c": "#cccccc"
+        },
+        "4, 13"
+      ],
+      [
+        {
+          "w": 1.25,
+          "c": "#aaaaaa"
+        },
+        "5, 0",
+        {
+          "w": 1.25
+        },
+        "5, 1",
+        {
+          "w": 1.25
+        },
+        "5, 2",
+        {
+          "w": 6.25,
+          "c": "#cccccc"
+        },
+        "5, 6",
+        {
+          "c": "#aaaaaa"
+        },
+        "5,9",
+        "5, 10",
+        "5, 11",
+        {
+          "c": "#cccccc"
+        },
+        "5, 12",
+        "5, 13",
+        "5, 14"
+      ]
+    ]
+  }
+}
